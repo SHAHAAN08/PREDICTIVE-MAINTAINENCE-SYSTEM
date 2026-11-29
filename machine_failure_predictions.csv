@@ -1,0 +1,11 @@
+Type,Air temperature [K],Process temperature [K],Rotational speed [rpm],Torque [Nm],Tool wear [min],Predicted_Failure,Failure_Probability,Status
+M,298.1,308.6,1551,42.8,0,0,0.0,No Machine Failure
+L,298.2,308.7,1408,46.3,3,0,0.0002,No Machine Failure
+H,300.5,310.8,1800,25.5,35,0,0.0002,No Machine Failure
+M,301.2,311.5,1250,65.0,180,1,0.8202,Machine Failure
+L,302.5,312.8,1350,70.0,220,1,0.9954,Machine Failure
+H,299.5,309.8,2200,15.0,210,0,0.3548,No Machine Failure
+M,303.0,313.2,1200,72.0,240,1,0.9914,Machine Failure
+L,297.5,307.9,1600,38.0,80,0,1e-04,No Machine Failure
+H,300.0,310.2,1450,50.0,250,1,0.5937,Machine Failure
+M,301.0,311.0,2000,20.0,120,0,0.0003,No Machine Failure
